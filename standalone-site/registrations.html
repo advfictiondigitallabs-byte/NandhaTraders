@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Business Registrations | Nandha Traders</title>
+  <link rel="icon" href="logo-nandha-approved.png">
+  <link rel="stylesheet" href="fonts/fonts.css">
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #faf8f1; color: #232d28; font: 1rem/1.55 "Plus Jakarta Sans", sans-serif; }
+    header { background: white; border-bottom: 1px solid #e5dcbe; }
+    .wrap { max-width: 78rem; margin: auto; padding: 1rem clamp(1rem, 4vw, 2.5rem); }
+    header .wrap { display: flex; align-items: center; gap: .8rem; font-weight: 700; color: #064526; }
+    header img { width: 3rem; height: 3rem; }
+    main.wrap { padding-block: 2rem 4rem; }
+    h1, h2 { font-family: Fraunces, Georgia, serif; color: #064526; line-height: 1.15; }
+    h1 { font-size: clamp(2rem, 5vw, 3.5rem); margin-bottom: .5rem; }
+    h2 { font-size: 1.35rem; margin: 0; }
+    a { color: #064526; font-weight: 700; text-underline-offset: .2em; }
+    a:focus-visible { outline: 3px solid #80600b; outline-offset: 4px; }
+    .gallery { display: grid; gap: 1rem; margin-top: 2rem; }
+    article { display: flex; flex-direction: column; min-width: 0; padding: 1rem; border: 1px solid #e5dcbe; border-radius: 1.25rem; background: white; }
+    article p { margin: .4rem 0 1rem; color: #46544c; font-size: .9rem; }
+    article img { display: block; width: 100%; aspect-ratio: 210 / 297; object-fit: contain; border: 1px solid #e5dcbe; margin-top: auto; }
+    article a { align-self: start; margin-top: 1rem; }
+    @media (min-width: 58rem) { .gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><img src="logo-nandha-approved.png" alt="" width="48" height="48">Nandha Traders</div></header>
+  <main class="wrap">
+    <a href="index.html#registrations">← Back to Nandha Traders</a>
+    <h1>Business Registrations</h1>
+    <p>First-page previews of the GST, IEC and Udyam registration certificates.</p>
+    <div class="gallery">
+      <article>
+        <h2>GST Registration Certificate</h2>
+        <p>Government of India · Form GST REG-06</p>
+        <img src="certificates/gst-registration.png" alt="First page of the GST Registration Certificate for Nandha Traders">
+        <a href="certificates/gst-registration.png" aria-label="View full size: GST Registration Certificate">View full size</a>
+      </article>
+      <article>
+        <h2>Importer-Exporter Code Certificate</h2>
+        <p>Directorate General of Foreign Trade</p>
+        <img src="certificates/iec-registration.png" alt="First page of the Importer-Exporter Code Certificate for Nandha Traders">
+        <a href="certificates/iec-registration.png" aria-label="View full size: Importer-Exporter Code Certificate">View full size</a>
+      </article>
+      <article>
+        <h2>Udyam Registration Certificate</h2>
+        <p>Ministry of Micro, Small and Medium Enterprises</p>
+        <img src="certificates/udyam-registration.png" alt="First page of the Udyam Registration Certificate for Nandha Traders">
+        <a href="certificates/udyam-registration.png" aria-label="View full size: Udyam Registration Certificate">View full size</a>
+      </article>
+    </div>
+  </main>
+</body>
+</html>
