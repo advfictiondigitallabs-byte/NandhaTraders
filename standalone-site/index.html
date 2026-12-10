@@ -13,18 +13,8 @@
 <meta name="theme-color" content="#063F2A" />
 <link rel="stylesheet" href="fonts/fonts.css" />
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
-<script src="https://cdn.tailwindcss.com"></script>
-<script>
-tailwind.config = { theme: { extend: {
-  colors: {
-    forest: { 900:'#063F2A', 800:'#064526', 700:'#0D5C35', 600:'#147343', 100:'#E6F2EB' },
-    harvest: { 600:'#80600B', 500:'#D69A08', 400:'#E5B84C', 300:'#F2D07E', 100:'#FCF4DC' },
-    linen: { 50:'#FAF8F1', 100:'#F3EEDF', 200:'#E5DCBE' },
-    slateink: '#232D28'
-  },
-  fontFamily: { sans:['"Plus Jakarta Sans"','sans-serif'], display:['Fraunces','serif'] }
-}}};
-</script>
+<link rel="stylesheet" href="site.css">
+
 <noscript><style>.reveal{opacity:1!important;transform:none!important}</style></noscript>
 <style>
   .reveal{opacity:0;transform:translateY(24px);transition:all .8s cubic-bezier(.2,.7,.2,1)}
@@ -48,8 +38,12 @@ tailwind.config = { theme: { extend: {
   details[open] .faq-ic{transform:rotate(45deg)}
   details summary::-webkit-details-marker{display:none}
 </style>
+<link rel="canonical" href="https://www.nandhatraders.com/">
+<meta property="og:image" content="https://www.nandhatraders.com/rice.jpg">
+<meta name="twitter:image" content="https://www.nandhatraders.com/rice.jpg">
 </head>
 <body class="bg-linen-50 text-slateink font-sans antialiased">
+<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-[100] focus:bg-white focus:p-3">Skip to main content</a>
 
 <!-- TOP STRIP -->
 <div class="hidden md:block bg-forest-900 text-white/80 text-xs">
@@ -93,7 +87,8 @@ tailwind.config = { theme: { extend: {
 <div id="menuScrim" class="hidden lg:hidden fixed inset-0 z-40 bg-forest-900/60 backdrop-blur-[2px]"></div>
 
 <!-- HERO -->
-<section id="home" class="relative overflow-hidden">
+<main id="main-content" tabindex="-1">
+<section id="home" class="relative overflow-hidden bg-forest-900">
   <div class="absolute inset-0">
     <img src="rice.jpg" alt="Bowls of South Indian rice varieties" class="w-full h-full object-cover" width="1200" height="912" />
     <div class="absolute inset-0 bg-forest-900/75"></div>
@@ -221,7 +216,19 @@ tailwind.config = { theme: { extend: {
         <div class="relative h-56 overflow-hidden group"><img src="rice.jpg" alt="Bowls of South Indian rice varieties" loading="lazy" width="1200" height="912" class="w-full h-full object-cover group-hover:scale-105 transition duration-700" /><div class="absolute inset-0 bg-gradient-to-t from-forest-900/80 to-transparent"></div><span class="absolute bottom-4 left-6 text-xs font-bold uppercase tracking-widest text-harvest-400">Sourced from Tamil Nadu</span></div>
         <div class="p-8 md:p-10">
         <div class="flex items-center gap-4"><div class="w-12 h-12 rounded-xl bg-forest-800 text-harvest-400 flex items-center justify-center"><i class="fa-solid fa-wheat-awn"></i></div><h3 class="font-display text-2xl font-bold text-forest-800">Our Rice Collection</h3></div>
-        <div id="riceList" class="mt-8 flex flex-wrap gap-3"></div>
+        <div id="riceList" class="mt-8 flex flex-wrap gap-3">
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Idli Rice</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Ponni Rice</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Boiled Rice</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Raw Rice</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Seeraga Samba</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Sona Masoori</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Ponni Boiled Rice</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Karuppu Kavuni</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Mappillai Samba</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Kichili Samba</span>
+          <span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white shadow-sm">Broken Rice</span>
+        </div>
         </div>
       </div>
     </div>
@@ -319,6 +326,7 @@ tailwind.config = { theme: { extend: {
 </section>
 
 <!-- FOOTER -->
+</main>
 <footer class="bg-forest-900 border-t border-white/10 text-white/70 text-sm">
   <div class="max-w-7xl mx-auto px-5 pt-10 pb-28 md:pb-10 flex flex-col md:flex-row gap-6 md:gap-8 items-start md:items-center justify-between">
     <div class="flex items-start gap-4">
@@ -350,8 +358,6 @@ tailwind.config = { theme: { extend: {
 
 <script>
 const rice = ['Idli Rice','Ponni Rice','Boiled Rice','Raw Rice','Seeraga Samba','Sona Masoori','Ponni Boiled Rice','Karuppu Kavuni','Mappillai Samba','Kichili Samba','Broken Rice'];
-const chip = t => `<span class="chip border border-linen-200 rounded-full px-4 py-2 text-sm font-semibold text-forest-800 bg-white hover:border-harvest-500 hover:text-forest-800 shadow-sm"><i class="fa-solid fa-circle-check text-harvest-500 mr-2 text-xs"></i>${t}</span>`;
-document.getElementById('riceList').innerHTML = rice.map(chip).join('');
 
 const why = [
   ['fa-tractor','Regional Sourcing','Rice sourced through established trade networks in Tamil Nadu.'],
